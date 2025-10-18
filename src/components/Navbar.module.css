@@ -1,0 +1,70 @@
+/* สไตล์สำหรับแถบ Navbar ทั้งหมด */
+.navbar {
+  background-color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* สไตล์สำหรับโลโก้ */
+.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  text-decoration: none;
+}
+
+/* สไตล์สำหรับกลุ่มเมนู */
+.menu {
+  display: flex;
+  gap: 1.5rem; /* ระยะห่างระหว่างเมนู */
+}
+
+.menu a {
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #3b82f6;
+}
+
+/* สไตล์สำหรับปุ่ม Login */
+.loginButton {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  text-decoration: none;
+}
+
+.loginButton:hover {
+  background-color: #2563eb;
+}
+/* เพิ่มโค้ดส่วนนี้เข้าไป */
+.authSection {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.welcomeText {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.logoutButton {
+  background-color: #ef4444; /* Red color */
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logoutButton:hover {
+  background-color: #dc2626;
+}

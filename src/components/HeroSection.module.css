@@ -1,0 +1,58 @@
+.hero {
+  /* เพิ่มคุณสมบัติรูปภาพ */
+  background-image: url('/restaurant-hero.jpg'); /* << แก้ชื่อไฟล์ตามที่คุณตั้งไว้ในโฟลเดอร์ public */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* แก้ไขคุณสมบัติเดิม */
+  text-align: center;
+  padding: 6rem 1rem;
+  color: white;
+  position: relative;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  /* color: #111827; << ไม่ต้องใช้แล้ว เพราะสีถูกกำหนดใน .hero */
+  margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+  font-size: 1.125rem;
+  /* color: #4b5563; << ไม่ต้องใช้แล้ว */
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.heroButton {
+  background-color: #8db9ff;
+  color: rgb(63, 63, 63);
+  padding: 0.90rem 2rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.heroButton:hover {
+  background-color: #2563eb;
+}
+
+/* --- เพิ่มโค้ด 2 บล็อกนี้เข้าไปท้ายไฟล์ --- */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.heroTitle, .heroSubtitle, .heroButton {
+  position: relative;
+  z-index: 2;
+}

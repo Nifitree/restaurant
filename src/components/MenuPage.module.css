@@ -1,0 +1,12 @@
+/* วางใน src/components/MenuPage.module.css */
+.menuContainer { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem; }
+.title { font-size: 2.5rem; font-weight: bold; text-align: center; margin-bottom: 2rem; }
+.searchBar { margin-bottom: 2rem; text-align: center; }
+.searchBar input { width: 100%; max-width: 400px; padding: 0.75rem; font-size: 1rem; border-radius: 8px; border: 1px solid #ccc; }
+.menuGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+.menuCard { background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden; }
+.menuImage { width: 100%; height: 200px; object-fit: cover; }
+.menuInfo { padding: 1.5rem; }
+.menuName { font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem; }
+.menuDesc { color: #666; margin-bottom: 1rem; }
+.menuPrice { font-size: 1.1rem; font-weight: bold; color: #333; }

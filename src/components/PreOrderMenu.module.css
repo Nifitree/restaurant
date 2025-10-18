@@ -1,0 +1,187 @@
+/* src/components/PreOrderMenu.module.css */
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.menuSection h2, .cartSection h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.menuGrid {
+  display: grid;
+  gap: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+  padding-right: 1rem;
+}
+
+.menuItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff; /* พื้นหลังสีขาว */
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* เพิ่มเงาเล็กน้อย */
+  border: 1px solid #eee; /* เพิ่มเส้นขอบ */
+}
+.menuItem h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+  color: #333;
+}
+.menuItem p {
+  color: #666;
+  font-weight: 500;
+}
+
+.addButton {
+  background: #3b82f6; /* สีน้ำเงิน */
+  color: white;
+  border: none;
+  width: 36px; /* ขนาดใหญ่ขึ้น */
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.5rem; /* ตัวบวกใหญ่ขึ้น */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s ease-in-out;
+}
+.addButton svg {
+    width: 20px;
+    height: 20px;
+}
+.addButton:hover {
+  background-color: #2563eb;
+}
+
+.cartSection {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+.cartSection ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  max-height: 300px; /* จำกัดความสูงของตะกร้า */
+  overflow-y: auto;
+}
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed #eee; /* เส้นประ */
+}
+.cartItem:last-child {
+    border-bottom: none;
+}
+.cartItemInfo {
+  display: flex;
+  flex-direction: column;
+}
+.cartItemInfo span:first-child {
+  font-weight: 500;
+  color: #333;
+}
+.cartItemInfo span:last-child {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.removeButton {
+  background: #ef4444; /* สีแดง */
+  color: white;
+  border: none;
+  width: 32px; /* ขนาดปุ่มลบ */
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s ease-in-out;
+}
+.removeButton svg {
+    width: 18px;
+    height: 18px;
+}
+.removeButton:hover {
+  background-color: #dc2626;
+}
+
+.cartSection h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: right;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.actions button {
+  padding: 0.85rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.2s ease-in-out;
+}
+.actions button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+.skipButton {
+  background: #e5e7eb; /* เทาอ่อน */
+  color: #4b5563;
+}
+.skipButton:hover:not(:disabled) {
+  background-color: #d1d5db;
+}
+.confirmButton {
+  background: #16a34a; /* เขียว */
+  color: white;
+}
+.confirmButton:hover:not(:disabled) {
+  background-color: #15803d;
+}
+/* เพิ่มโค้ดส่วนนี้เข้าไปท้ายไฟล์ */
+.searchBar {
+  margin-bottom: 1.5rem;
+}
+
+.searchBar input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-sizing: border-box; /* ป้องกัน input เลยขอบ */
+}
+
+.searchBar input:focus {
+  outline: none;
+  border-color: #3b82f6; /* สีน้ำเงินตอน focus */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
